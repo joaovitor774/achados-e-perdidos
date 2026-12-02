@@ -1,0 +1,19 @@
+{
+  "name": "@achados/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "banco:popular": "bun src/banco/popular.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@achados/tipos": "workspace:*",
+    "@scalar/client-side-rendering": "^0.4.21"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
