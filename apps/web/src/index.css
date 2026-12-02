@@ -1,0 +1,51 @@
+/*
+ * ESTILOS  (apps/web/src/index.css)
+ * Importa o Tailwind e define as cores e fontes do design (Google Stitch).
+ * Cada cor vira uma classe: --color-primaria → bg-primaria, text-primaria...
+ */
+@import "tailwindcss";
+
+@theme {
+  --font-titulo: "Outfit", sans-serif;
+  --font-texto: "DM Sans", sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  --color-primaria: #640023; /* vinho dos botões */
+  --color-primaria-hover: #881337;
+  --color-fundo: #fcf9f7; /* fundo da página */
+  --color-cartao: #ffffff; /* fundo dos cartões */
+  --color-cartao-escuro: #f6f3f1; /* cabeçalho da tabela, rodapé do painel */
+  --color-borda: #debfc2;
+  --color-texto: #1b1c1b;
+  --color-texto-fraco: #574144;
+  --color-icone: #8a7174;
+  --color-erro: #ba1a1a;
+  --color-erro-fundo: #ffdad6;
+
+  /* Situação "guardado" (amarelo) e "devolvido" (verde) */
+  --color-guardado: #92400e;
+  --color-guardado-fundo: #fef3c7;
+  --color-devolvido: #166534;
+  --color-devolvido-fundo: #dcfce7;
+}
+
+body {
+  background: var(--color-fundo);
+  color: var(--color-texto);
+  font-family: var(--font-texto);
+}
+
+/* Ícones do Google (Material Symbols): <span className="icone">search</span> */
+.icone {
+  font-family: "Material Symbols Outlined";
+  font-size: 18px;
+  line-height: 1;
+  display: inline-block;
+  vertical-align: middle;
+  user-select: none;
+}
+
+/* Fundo escurecido atrás do painel lateral */
+dialog::backdrop {
+  background: rgba(48, 48, 47, 0.45);
+}

@@ -25,7 +25,7 @@ A estrutura segue o projeto de referência do professor (`academico/` do reposit
 achados-e-perdidos/
 ├── apps/
 │   ├── api/          ← servidor (Bun + SQLite)
-│   └── web/          ← site (React), feito por outra parte do grupo
+│   └── web/          ← site (React + Vite + Tailwind)
 ├── packages/
 │   └── tipos/        ← formatos de Local, Categoria e Item, usados pela API e pelo site
 ├── docs/             ← documentação do banco e da API
@@ -41,14 +41,15 @@ Precisa do [Bun](https://bun.sh) instalado.
 ```bash
 bun install            # instala as dependências
 bun run banco:popular  # cria o banco com dados de exemplo
-bun run dev            # liga a API em http://localhost:3333
+bun run dev            # liga a API (porta 3333) e o site (porta 5173) juntos
 bun run test           # roda os testes das regras
 ```
 
-Depois de ligar a API:
+Depois de ligar:
 
 | O quê | Endereço |
 | --- | --- |
+| **O site** | http://localhost:5173 |
 | Conferir se está funcionando | http://localhost:3333/api/status |
 | Documentação interativa (Scalar) | http://localhost:3333/api/docs |
 

@@ -18,7 +18,7 @@ http://localhost:3333/api/docs.
 Resposta de `GET /api/status`:
 
 ```json
-{ "mensagem": "API de Achados e Perdidos funcionando!", "tabelas": ["itens", "locais"] }
+{ "mensagem": "API de Achados e Perdidos funcionando!", "tabelas": ["categorias", "itens", "locais"] }
 ```
 
 ## Locais
