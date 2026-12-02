@@ -1,10 +1,14 @@
 {
   "name": "achados-e-perdidos",
   "private": true,
-  "workspaces": ["apps/*", "packages/*"],
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
-    "dev": "bun run --filter @achados/api dev",
+    "dev": "bun run --filter \"@achados/*\" dev",
     "dev:api": "bun run --filter @achados/api dev",
+    "dev:web": "bun run --filter @achados/web dev",
     "banco:popular": "bun run --filter @achados/api banco:popular",
     "test": "bun run --filter @achados/api test"
   }

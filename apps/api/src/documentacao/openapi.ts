@@ -171,7 +171,7 @@ export const especificacao = {
             description: "API no ar",
             content: {
               "application/json": {
-                example: { mensagem: "API de Achados e Perdidos funcionando!", tabelas: ["itens", "locais"] },
+                example: { mensagem: "API de Achados e Perdidos funcionando!", tabelas: ["categorias", "itens", "locais"] },
               },
             },
           },

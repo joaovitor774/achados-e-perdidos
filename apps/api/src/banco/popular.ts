@@ -40,7 +40,7 @@ criarTabelas(banco);
 // 3a. Locais
 // ------------------------------------------------------------------
 console.log("📍 Cadastrando locais...");
-const locais = ["Biblioteca", "Bloco A"];
+const locais = ["Biblioteca", "Bloco A", "Bloco B", "Cantina", "Laboratório de Informática", "Quadra"];
 
 for (const nome of locais) {
   // O "?" é um ESPAÇO RESERVADO: o valor de verdade vai no .run(...).
